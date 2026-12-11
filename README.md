@@ -2,7 +2,12 @@
 
 A home screen for LG TVs, for [Glasshouse](https://github.com/rorygallagher2024/glasshouse).
 
-![Dots: the YouTube logo drawn in glowing dots above a curved row of app logos](preview.jpg)
+![Dots in motion: moving along YouTube, Plex, Stremio and Spotify, then opening Spotify](docs/tour.webp)
+
+| | | |
+|---|---|---|
+| ![Dots on YouTube](docs/still-1.jpg) | ![Dots on Spotify](docs/still-2.jpg) | ![Dots opening Spotify](docs/still-3.jpg) |
+| On YouTube | On Spotify | Opening Spotify |
 
 Dots draws the logo of whichever app you're on out of thousands of glowing dots. Move to another app and a wave sweeps through and redraws them. Open one and its logo comes forward, with soft ripples, until the app is ready.
 
